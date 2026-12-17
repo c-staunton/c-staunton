@@ -1,4 +1,7 @@
-## Hi there 👋
+## Hi, I'm Cillian 👋
+
+[![wakatime](https://wakatime.com/badge/user/64fde7d6-832e-473d-b51a-38dbf32d321b.svg)](https://wakatime.com/@64fde7d6-832e-473d-b51a-38dbf32d321b)
+
 
 <!--
 **c-staunton/c-staunton** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
